@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .dark-mode {
+            background-color: black;
+            color: white;
+        }
+
+        body {
+            padding: 25px;
+            background-color: white;
+            color: black;
+            font-size: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <input id="userColor">
+
+
+    <button id="applyBtn">chenge color</button>
+    <button id="dark">Toggle dark mode</button>
+
+    <div id="displayBox" style="width: 450px; height: 450px; border: 4px solid black;"></div>
+
+
+
+
+
+    <script>
+        const div1 = document.getElementById("displayBox")
+        const button1 = document.getElementById("applyBtn")
+        const input1 = document.getElementById("userColor")
+        const dark1 = document.getElementById("dark")
+        const body = document.body;
+
+        console.log(input1.value);
+
+        input1.addEventListener("input", () => {
+            div1.style.background = input1.value
+
+        });
+        button1.addEventListener("click", () => {
+            if (!input1.value) {
+                alert("Please enter a color!")
+            } else {
+                div1.style.background = input1.value
+                input1.value = ""
+
+            }
+        });
+
+        dark1.addEventListener("click", () => {
+
+            
+            body.classList.toggle("dark-mode")
+            // if(body.style)
+            // div1.style.border = 
+
+
+
+        });
+
+
+    </script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- <div id="or">Hello</div>
+    <script>
+        const elm = document.getElementById("or");
+        const ok = true;
+        setTimeout(()=>{
+            if (ok) {
+                elm.style.color = 'red'
+                elm.innerHTML = 'orel'
+            }
+        },5000)
+
+    </script>
+    <div id="david">david</div>
+    <script>
+        const dav = document.getElementById("david")
+        dav.style.color = "rad"
+        dav.addEventListener("dblclick",()=>{
+            dav.style.background = "blue"
+        })
+    </script> -->
+
+
+</body>
+
+</html>
